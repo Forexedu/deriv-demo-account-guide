@@ -238,12 +238,16 @@ Yes, the demo account is specifically designed for beginners.
 
 # Related Deriv Guides
 
-You may also find these guides helpful.
+# Related Deriv Guides
 
-- https://github.com/AsifZubair/deriv-account-opening-guide
-- https://github.com/AsifZubair/deriv-account-opening-pakistan
-- https://github.com/AsifZubair/deriv-account-verification-guide
+You may also like these Deriv tutorials:
 
+- [Deriv Account Opening Guide](https://github.com/Forexedu/deriv-account-opening-guide)
+- [Deriv Account Opening in Pakistan](https://github.com/Forexedu/deriv-account-opening-pakistan)
+- [Deriv Account Verification Guide](https://github.com/Forexedu/deriv-account-verification-guide)
+- [Deriv Demo Account Guide](https://github.com/Forexedu/deriv-demo-account-guide)
+
+These guides explain everything about opening, verifying, and using a Deriv trading account.
 These guides explain how to open and verify your Deriv account step by step.
 
 ---
